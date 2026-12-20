@@ -3,8 +3,8 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "AI_Emotions_Corpus"
 version: "1.1"
-date-released: "2026"
-doi: ""
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25439341"
 abstract: >
   A contrastive corpus for the discourse-pragmatic analysis of artificial
   empathy and emotionally supportive language in human–AI interaction.
@@ -27,4 +27,21 @@ keywords:
   - corpus linguistics
   - pragmatics
 license: "CC-BY-4.0"
+url: "https://doi.org/10.5281/zenodo.25439341"
 repository-code: "https://github.com/chelovargas/AI_Emotions_Corpus"
+references:
+  - type: book-section
+    title: "Artificially Affective: Discourse, Emotions, and the Production of Empathy in Human AI Interaction"
+    authors:
+      - family-names: "Vargas-Sierra"
+        given-names: "Chelo"
+    collection-title: "The Discourse of Digitised Emotions"
+    editors:
+      - family-names: "Parini"
+        given-names: "A."
+      - family-names: "Yus"
+        given-names: "F."
+    publisher:
+      name: "Routledge"
+    year: 2026
+    doi: "10.4324/9781003733515-5"
