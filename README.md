@@ -1,5 +1,7 @@
 # AI_Emotions_Corpus
 
+**DOI:** [10.5281/zenodo.25439341](https://doi.org/10.5281/zenodo.25439341)
+
 **AI_Emotions_Corpus** is a contrastive corpus for the discourse-pragmatic analysis of artificial empathy and emotionally supportive language in human–AI interaction. The dataset brings together three complementary components: controlled elicited dialogues with ChatGPT, naturally occurring user-shared Replika interactions, and public metapragmatic commentary in the form of Reddit posts and app-store reviews.
 
 The corpus has been designed for **qualitative, corpus-informed, and contrastive analysis** rather than for statistical generalisation. Its main purpose is to support the study of how emotional support, affective positioning, relationality, safety alignment, and user evaluation are discursively constructed across different AI systems and communicative settings.
@@ -178,7 +180,13 @@ The dataset should therefore be interpreted as a resource for qualitative and co
 
 If you cite this dataset, please cite the full corpus as follows:
 
-**Vargas Sierra, C. (2026). *AI_Emotions_Corpus* (Version 1.0) [Data set]. GitHub. https://github.com/chelovargas/AI_Emotions_Corpus**
+**Vargas Sierra, C. (2026). *AI_Emotions_Corpus* (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25439341**
+
+### Related publication
+
+This dataset supplements the following chapter:
+
+Vargas-Sierra, C. (2026). Artificially Affective: Discourse, Emotions, and the Production of Empathy in Human AI Interaction. In A. Parini & F. Yus (Eds.), *The Discourse of Digitised Emotions* (1st ed.). Routledge. https://doi.org/10.4324/9781003733515-5
 
 ## Authors
 
